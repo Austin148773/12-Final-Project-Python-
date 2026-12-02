@@ -1,4 +1,6 @@
 #AI was used the exect way it was used is in a sep file. 
+#Austin White
+
 
 import pygame
 
@@ -15,11 +17,27 @@ while running:
             running = False
 
     # Update game logic here
-    def player():
+    #Player data
+    #def player():
+            
+    #Drawing the player 
+            
+    #Read KBM inputs 
+    keys = pygame.key.get_pressed()
+    keys[pygame.K_LEFT]
+    keys[pygame.K_RIGHT]
+    #moving the player
+            
+    #Time based movment
+            
+    #Keep the player on screen 
+            
         
+
+
     # Draw
     screen.fill("purple")
-    # Draw your game objects here
+    # Draw game objects here
 
     pygame.display.flip()
 
